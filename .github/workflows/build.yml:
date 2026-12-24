@@ -1,0 +1,7 @@
+- name: Run flutter pub get
+  working-directory: ./school30
+  run: flutter pub get
+
+- name: Build APK
+  working-directory: ./school30
+  run: flutter build apk --release
